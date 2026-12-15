@@ -24,6 +24,15 @@ function formatTime(d) {
     return `${after12}:${mins} ${AMPM}`
 }
 
+function detectTheme() {
+    var theme = document.getElementById("theme");
+    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        theme.href = './css/gothStyle.css'
+    } else (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches){
+        theme.href = './css/gothStyle.css'
+    }
+}
+
 
 function toggleMode(mode) {
     const light = document.getElementById('viewLightMode');
@@ -44,6 +53,7 @@ function toggleMode(mode) {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+    window.onload = detectTheme();
     const savedTheme = localStorage.getItem('theme') || 'light';
     toggleMode(savedTheme);
 });
