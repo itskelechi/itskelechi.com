@@ -25,35 +25,79 @@ function formatTime(d) {
 }
 
 function detectTheme() {
-    var theme = document.getElementById("theme");
-    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        theme.href = './css/gothStyle.css'
-    } else (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches){
-        theme.href = './css/gothStyle.css'
-    }
+    return window.matchMedia('(prefers-color-scheme: dark)').matches
+        ? 'dark'
+        : 'light';
 }
 
 
 function toggleMode(mode) {
+    const theme = document.getElementById("theme");
+
     const light = document.getElementById('viewLightMode');
     const dark = document.getElementById('viewDarkMode');
     const arte = document.getElementById('viewArteMode');
 
+    const themeFolders = {
+        light: {
+            folder: "LightMode",
+            css: "style.css"
+        },
+        dark: {
+            folder: "DarkMode",
+            css: "gothStyle.css"
+        },
+        arte: {
+            folder: "ArteMode",
+            css: "arteStyle.css"
+        },
+        punk: {
+            folder: "PunkMode",
+            css: "punkStyle.css"
+        }
+    };
+    const { folder, css } = themeFolders[mode];
+    theme.href = `/css/${css}`;
+
+    document.documentElement.dataset.mode = mode;
+    document.documentElement.dataset.theme = mode;
+
+    //update mode toggle button
     if (mode === 'light') {
-        light.classList.add('active')
+        light.classList.add('active');
         document.documentElement.dataset.theme = 'light';
+        dark.classList.remove('active');
+        arte.classList.remove('active');
     } else if (mode === 'dark') {
         dark.classList.add('active')
         document.documentElement.dataset.theme = 'dark';
+        light.classList.remove('active');
+        arte.classList.remove('active');
     } else if (mode === 'arte') {
         arte.classList.add('active')
         document.documentElement.dataset.theme = 'arte';
+        dark.classList.remove('active');
+        light.classList.remove('active');
     }
+
+
     localStorage.setItem('theme', mode);
+    
+    //update mode
+    document.querySelectorAll("[data-theme-image]").forEach(img => {
+        const relPath = img.dataset.relativePath;
+        if (!relPath) return;
+        img.src = `/SiteImages/${folder}/${relPath}`
+    });
+
+    document.querySelectorAll("[data-theme-prj-image]").forEach(img => {
+        const relPath = img.dataset.relativePath;
+        if (!relPath) return;
+        img.src = `/SiteImages/portfolio/projects/${folder}/${relPath}`
+    });
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    window.onload = detectTheme();
-    const savedTheme = localStorage.getItem('theme') || 'light';
-    toggleMode(savedTheme);
+    const savedTheme = localStorage.getItem('theme');
+    toggleMode(savedTheme || detectTheme());
 });

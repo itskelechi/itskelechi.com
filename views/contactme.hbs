@@ -1,6 +1,6 @@
 
       <div class="container">
-        <div id="left-column">
+        <div id="cc-left-column">
           {{!-- render Visitor Notes --}}
           <div class="window2" style="inline-size: 90%; block-size: auto; ">
             <div class="title-bar" style="">
@@ -16,7 +16,7 @@
           </div>
 
         </div>
-        <div id="right-column">
+        <div id="cc-right-column">
         {{>commentform}}
         {{>contactform}}
 
@@ -26,7 +26,7 @@
     </main>
 
 <style>
-  #left-column, #right-column {
+  #cc-left-column, #cc-right-column {
     display: flex;
     margin: 0.25rem;
     align-items: center;
@@ -36,32 +36,6 @@
     margin-inline-start: auto;
   }    
 
-  #left-column {
-    background-image: url('SiteImages/LightMode/layout/computer.jpg');
-    background-size: cover;
-    background-position: center; 
-    background-repeat: no-repeat;
-    flex: 1;
-    inset-inline-start: 0;
-    max-inline-size: 75%;
-    gap: 0.125rem;
-    min-inline-size: 10rem;
-    inset-inline-start:0;
-    margin: 0 auto;
-    padding: 2rem;
-  }
-  
-  #right-column {
-    background-image: url('SiteImages/LightMode/layout/waitroom.jpg');
-    background-size: cover;
-    background-position: center; 
-    background-repeat: no-repeat;
-    inset-inline-end: 0;
-    flex: 2;
-    margin: 0 auto;
-    padding: 10px;
-    max-inline-size: 25%;
-  }
 
 </style>
     

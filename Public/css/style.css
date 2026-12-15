@@ -154,14 +154,105 @@ hr{
 /*Pages*/
 
 .home-page {
-    block-size: 100vh; 
-    inline-size: 100vw;
-    display: flex;
-    justify-content: center;    
-    align-items: center;        
-    /*text-align: center;         */
-    margin: 1rem;
+  block-size: 100vh; 
+  inline-size: 100vw;
+  display: flex;
+  justify-content: center;    
+  align-items: center;        
+  /*text-align: center;         */
+  margin: 1rem;
 }
+#home-center-column {
+  background-image: url('/SiteImages/LightMode/gallery/spa.jpg') !important;
+  background-size: cover;
+  background-position: center; 
+  background-repeat: no-repeat;
+  flex: 2;
+  margin: 0 auto;
+  max-inline-size: 60%;
+}
+
+#about-left-column {
+  background-image: url('/SiteImages/LightMode/gallery/books.jpg');
+  background-size: cover;
+  background-position: center; 
+  background-repeat: no-repeat;
+  flex: 1;
+  inset-inline-start: 0;
+  max-inline-size: 25%;
+  gap: 0.125rem;
+  min-inline-size: 10rem;
+  inset-inline-start:0;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+#about-right-column {
+  background-image: url('/SiteImages/LightMode/gallery/computer-garden.jpg');
+  background-size: cover;
+  background-position: center; 
+  background-repeat: no-repeat;
+  inset-inline-end: 0;
+  flex: 2;
+  margin: 0 auto;
+  padding: 10px;
+  max-inline-size: 75%;
+}
+
+#prj-left-column {
+  background-image: url('/SiteImages/LightMode/gallery/pond.jpg');
+  background-size: cover;
+  background-position: center; 
+  background-repeat: no-repeat;
+  flex: 1;
+  inset-inline-start: 0;
+  max-inline-size: 25%;
+  gap: 0.125rem;
+  min-inline-size: 10rem;
+  inset-inline-start:0;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+#prj-right-column {
+  background-image: url('/SiteImages/LightMode/gallery/tub.jpg');
+  background-size: cover;
+  background-position: center; 
+  background-repeat: no-repeat;
+  inset-inline-end: 0;
+  flex: 2;
+  margin: 0 auto;
+  padding: 10px;
+  max-inline-size: 75%;
+}
+
+#cc-left-column {
+  background-image: url('/SiteImages/LightMode/layout/computer.jpg');
+  background-size: cover;
+  background-position: center; 
+  background-repeat: no-repeat;
+  flex: 1;
+  inset-inline-start: 0;
+  max-inline-size: 75%;
+  gap: 0.125rem;
+  min-inline-size: 10rem;
+  inset-inline-start:0;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+#cc-right-column {
+  background-image: url('/SiteImages/LightMode/layout/waitroom.jpg');
+  background-size: cover;
+  background-position: center; 
+  background-repeat: no-repeat;
+  inset-inline-end: 0;
+  flex: 2;
+  margin: 0 auto;
+  padding: 10px;
+  max-inline-size: 25%;
+}
+
 
 #frontpage, #waitroom, #err404{
   position:relative;

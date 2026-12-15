@@ -7,7 +7,8 @@
     <div class="input">
       <input type="text" name="query" id= "searchInput" placeholder="Find All Files" required>
       <button type="submit" onclick="search()">
-        <img src="../SiteImages/LightMode/buttons/search-btn.png" data-theme-image alt="Search">
+        <img src="../SiteImages/LightMode/buttons/search-btn.png" 
+        data-theme-image data-relative-path="buttons/search-btn.png" alt="Search">
       </button>
     </div>
   
@@ -22,7 +23,8 @@
       </div>
       <div class="window-body">
         <p>
-          <img src = "../SiteImages/LightMode/gallery/tub-cropped.jpg" class="windowIcon">
+          <img src = "../SiteImages/LightMode/gallery/tub-cropped.jpg" 
+          data-theme-image data-relative-path="gallery/tub-cropped.jpg" class="windowIcon">
         </p>
       </div>
     </div>
@@ -45,7 +47,7 @@
   <!--left-col end-->
 
   <!--center col-->
-  <div id="center-column">
+  <div id="home-center-column">
     
     <div class="window" style="margin: 3.5rem 0.5rem; inline-size: 80%; block-size: auto;">
       <div class="title-bar" >
@@ -83,7 +85,8 @@
           </p>
 
       <p class="signature">
-          <img src = "../SiteImages/LightMode/layout/signature.png" class="sign"></p>
+          <img src = "../SiteImages/LightMode/layout/signature.png" 
+          data-theme-image data-relative-path="layout/signature.png" class="sign"></p>
         </section>
 
       </div>
@@ -110,7 +113,8 @@
       </div>
     </div>
     <div class="window-body">
-      <img src = "../SiteImages/LightMode/gallery/pond.jpg" class="windowIcon">
+      <img src = "../SiteImages/LightMode/gallery/pond.jpg" 
+      data-theme-image data-relative-path="gallery/pond.jpg" class="windowIcon">
     </div>
   </div>
   
@@ -120,19 +124,23 @@
     
       <li> 
         <a href="https://www.facebook.com/theredgirlcompany" target="_blank" class="sm-btn">
-          <img src="../SiteImages/LightMode/Icons/facebook-icon.png" alt="Facebook" data-theme-image class="sm-icon">
+          <img src="../SiteImages/LightMode/icons/facebook-icon.png" alt="Facebook" 
+          data-theme-image data-relative-path="icons/facebook-icon.png" class="sm-icon">
         </a>
     
         <a href="https://www.instagram.com/mpdbg.jpg/" target="_blank" class="sm-btn">
-          <img src="../SiteImages/LightMode/Icons/instagram-icon.png" alt="Instagram" data-theme-image class="sm-icon">
+          <img src="../SiteImages/LightMode/icons/instagram-icon.png" alt="Instagram" 
+          data-theme-image data-relative-path="icons/instagram-icon.png" class="sm-icon">
         </a>
       
         <a href="https://www.linkedin.com/in/kelechi-ariwodo-735545114/" target="_blank" class="sm-btn">
-          <img src="../SiteImages/LightMode/Icons/linked-in.png" alt="LinkedIn" data-theme-image class="sm-icon">
+          <img src="../SiteImages/LightMode/icons/linked-in.png" alt="LinkedIn" 
+          data-theme-image data-relative-path="icons/linked-in.png" class="sm-icon">
         </a>
 
         <a href="https://open.spotify.com/user/12172732320?si=b77411fc88ca40ae" target="_blank" class="sm-btn">
-          <img src="../SiteImages/LightMode/Icons/spotify.png" alt="Spotify" data-theme-image class="sm-icon">
+          <img src="../SiteImages/LightMode/icons/spotify.png" alt="Spotify" 
+          data-theme-image data-relative-path="icons/spotify.png" class="sm-icon">
         </a>
       </li>
       
@@ -182,7 +190,7 @@
     block-size: auto;
   }
    
-  #left-column, #center-column, #right-column {
+  #left-column, #home-center-column, #right-column {
     display: flex;
     margin: 0.25rem;
     align-items: center;
@@ -201,16 +209,6 @@
 
   #right-column {
     inset-inline-end:0;
-  }
-
-  #center-column {
-    background-image: url('SiteImages/LightMode/gallery/spa.jpg');
-    background-size: cover;
-    background-position: center; 
-    background-repeat: no-repeat;
-    flex: 2;
-    margin: 0 auto;
-    max-inline-size: 60%;
   }
 
   #left-column {
@@ -238,7 +236,7 @@
   }
 
   @media (max-inline-size: 840px) {
-    #left-column, #right-column, #center-column {
+    #left-column, #right-column, #home-center-column {
       flex-basis: 100%; 
       max-inline-size: 100%; 
       block-size: auto;
