@@ -9,17 +9,17 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&ampdisplay=swap" rel="stylesheet">
     <link href="./css/style.css" rel="stylesheet" id="theme" type="text/css" media="all">
-    {{!-- <link href="./css/gothStyle.css" rel="stylesheet" type="text/css" media="all"> --}}
 
 
     <style>
         .viewModebtn {
             display: flex;
-            position: relative;
+            position: fixed;
             justify-content: center;
+            top: 10%;
             align-items: center;
             padding-bottom: 1rem;
-            z-index: 100;
+            z-index: 1;
             gap: 25px;
             flex-wrap: wrap;
         }
@@ -31,12 +31,17 @@
             cursor: url(./SiteImages/LightMode/icons/mouse-pointer.png), pointer;  
             box-shadow: 3px 3px #bd84a3, 0 0 0 3px #eddde3;
         }
+        .sm-btn-light:hover{
+            background-color: #cdffd8;
+            color: #a55280;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
        .sm-btn-dark{
-            border: 3px outset #000000; 
+            border: 3px outset #5d0a0a; 
             background-color: #490202;
             color: #c04136;
             transition: background-color 0.3s ease, color 0.3s ease;
-            cursor: url(./SiteImages/LightMode/icons/mouse-pointer.png), pointer;  
+            cursor: url(./SiteImages/DarkMode/icons/mouse-pointer.png), pointer;  
             box-shadow: 3px 3px #c04136, 0 0 0 3px #490202;
         }
         

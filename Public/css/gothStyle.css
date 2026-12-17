@@ -3,7 +3,7 @@
   padding: 0;
   box-sizing: border-box;
   scrollbar-width: 4px; 
-  scrollbar-color: #c38da2 #eeded2;
+  scrollbar-color: #760000 #490202;
   font-family: "Silkscreen", sans-serif;
 
 }
@@ -25,11 +25,11 @@
   --sky-blue: #684984; /* button visited */
   --baby-blue: #a78cae;
   --grey-blue: #3d2c4d;
-  --black: #ffffff; /* special text dark mode */
-  --white: #000000; /* special text light mode, button highlight */
+  --black: #000000; /* special text dark mode */
+  --white: #ffffff; /* special text light mode, button highlight */
   --baby-pink: #320101; /*button border*/
   --beige: #490202; /*Surface */
-  --button-shadow-light: #5d0a0a; /*outset button shadow */
+  --button-shadow-light: #6e1c1c; /*outset button shadow */
   --button-shadow-dark: #5d0a0a; /*inset button shadow */
   --light-pink: #7e0e12; /*dialog pink dark */
   --pale-pink: #ac0404; /*dialog pink light */
@@ -433,7 +433,7 @@ button,legend,select,option,table
 ,.tree-view,.window,.title-bar,li [role=tab]{
     font-family: "Silkscreen", sans-serif;
     /*padding: 5px 10px;*/
-    border: 3px outset var(--white); 
+    border: 3px outset var(--button-shadow-light); 
     background-color: var(--cream);
     color: var(--mauve-pink);
     transition: background-color 0.3s ease, color 0.3s ease;
@@ -446,7 +446,7 @@ button,legend,select,option,table
   inline-size: 80%;
   background: var(--cream);
   border: 4px inset var(--light-mauve);
-  /* box-shadow: 3px 3px #824255, 0 0 0 3px var(--light-mauve); */
+  box-shadow: 3px 3px var(--background-pink), 0 0 0 3px var(--light-mauve);
   margin: 2rem auto;
   font-family: "MS Sans Serif", sans-serif;
 }
@@ -458,7 +458,7 @@ button,legend,select,option,table
 
 .tab-button {
   padding: 0.25rem 1rem;
-  border-block-start: 2px solid var(--white);
+  border-block-start: 2px solid var(--baby-pink);
   border-block-end: none;
   font-size: 12px;
   cursor: pointer;
@@ -468,15 +468,15 @@ button,legend,select,option,table
 
 .tab-button.active {
   background: var(--cream);
-  border-block-start: 2px solid var(--white);
-  border-inline-start: 2px solid var(--white);
-  border-inline-end: 2px solid var(--light-mauve);
+  border-block-start: 2px solid var(--button-shadow-light);
+  border-inline-start: 2px solid var(--button-shadow-light);
+  border-inline-end: 2px solid var(--light-pink);
   font-size: 18px;
   border-block-end: none;
   font-weight: bold;
   box-shadow: none !important;
   outline: none;
-  color: var(--mauve-pink);
+  color: var(--white);
 }
 
 .tab-content {
@@ -521,7 +521,7 @@ form{
   background-color: var(--cream);
   padding: 4px;
   box-shadow: 
-    inset 2px 2px 0 var(--white)
+    inset 2px 2px 0 var(--button-shadow-light)
     inset -2px -2px 0 var(--mauve-pink)
     2px 2px 0 #824255, 0 0 0 3px var(--mauve-pink);
     block-size: 48px;
@@ -541,11 +541,11 @@ form{
   outline: none;
   box-shadow: 
     inset 2px 2px 0px var(--mauve-pink),
-    inset -2px -2px 0px var(--white);
+    inset -2px -2px 0px var(--button-shadow-light);
   margin-inline-start: -8px;
 }
 .input button {
-  border: 2px outset var(--white);
+  border: 2px outset var(--button-shadow-light);
   border-block-start: 3px solid var(--light-mauve);
 
   transition: background-color 0.3s ease;
@@ -666,7 +666,7 @@ button:active {
 
 button:disabled {
     background-color: var(--disabled-pink);
-    color: var(--white);
+    color: var(--black);
     border: 4px inset var(--white) var(--button-shadow-dark);
     cursor: url(./SiteImages/DarkMode/icons/mouse-pointer.png), not-allowed;  
 }
@@ -719,7 +719,7 @@ input[type="reset"]:disabled,
 .card{
   font-family: "Silkscreen", sans-serif;
   padding: 1rem;
-  border: 3px outset var(--white); 
+  border: 3px outset var(--button-shadow-light); 
   background-color: var(--disabled-pink);
   color: var(--mauve-pink);
   transition: background-color 0.3s ease, color 0.3s ease;
@@ -745,10 +745,10 @@ input[type="reset"]:disabled,
 }
 
 .window-spotify {  
-  border: 3px outset var(--white);
+  border: 3px outset var(--wine-pink);
   box-shadow: 3px 3px var(--grey-blue), 0 0 0 3px var(--pale-green);
-  border-style: outset;
-  background: #7ba5bf;
+  border-style: 3px outset var(--disabled-green);
+  background: #684984;
 }
 
 .window-body {
@@ -760,7 +760,6 @@ input[type="reset"]:disabled,
   display: flex;
   margin: 0.5rem;
   background-color: var(--light-mauve);
-  color: var(--white);
   justify-content: center;
 }
 .window-body button:hover {
@@ -780,7 +779,7 @@ input[type="reset"]:disabled,
 
 .window-body button:disabled {
     background-color: var(--disabled-pink);
-    color: var(--white);
+    color: var(--black);
     border: 3px inset var(--light-mauve) var(--button-shadow-dark);
     cursor: url(./SiteImages/DarkMode/icons/mouse-pointer.png), not-allowed;  
 }
@@ -867,7 +866,7 @@ input[type="reset"]:disabled,
 
 .title-bar-spotify button:disabled {
     background-color: var(--disabled-green);
-    color: var(--white);
+    color: var(--black);
     border: 3px inset var(--sage-green) var(--grey-blue);
     cursor: url(./SiteImages/DarkMode/icons/mouse-pointer.png), not-allowed;  
 
@@ -883,7 +882,7 @@ input[type="reset"]:disabled,
   justify-content: center;
   background-color: var(--cream);
   color: var(--light-mauve); 
-  border: 3px outset var(--white);
+  border: 3px outset var(--button-shadow-light);
   padding: 5px;
   text-decoration: none; 
   inline-size: fit-content;
