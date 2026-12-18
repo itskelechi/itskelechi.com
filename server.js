@@ -89,6 +89,16 @@ app.get('/blog',(req, res) => {
   });
 });
 
+app.get('/wait',(req, res) => {
+  console.log("Someone will come to fetch you shortly");
+  res.render('waitroom', {
+    PageTitle: 'Please hold.',
+    metaDesc: 'Stop trying to make fetch happen',
+    layout: 'buffer' 
+  });
+});
+
+
 
 app.use((req, res) => {
   console.log("so you found me...");

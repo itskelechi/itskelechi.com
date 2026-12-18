@@ -278,6 +278,18 @@ hr{
   background-image: url('/SiteImages/LightMode/layout/e404.jpg');
 }
 
+/* error page container */
+.return-home{
+    position: fixed;
+    top: 50%; 
+    right: max(46%, min(50px, calc(90% - (100vw - 705px))));        
+    transform: translateY(-50%);
+    text-align: center;
+    width: min(200px, 30vw);
+    height: 100px;
+    transition: all 0.3s ease;
+}
+
 /*------------------------------------------------------------------*/
 /*Header*/
 header {

@@ -10,19 +10,26 @@ function toggleMode(mode) {
     const themeFolders = {
         light: {
             folder: "LightMode",
-            css: "style.css"
+            css: "style.css",
+            err_redirect: "stones"
         },
         dark: {
             folder: "DarkMode",
-            css: "gothStyle.css"
+            css: "gothStyle.css",
+            err_redirect: "stars"
+
         },
         // arte: {
         //     folder: "ArteMode",
         //     css: "arteStyle.css"
+        //     err_redirect: ""
+
         // },
         // punk: {
         //     folder: "PunkMode",
         //     css: "punkStyle.css"
+        //     err_redirect: ""
+
         // }
     };
     const { folder, css } = themeFolders[mode];
@@ -53,6 +60,11 @@ function toggleMode(mode) {
         if (!relPath) return;
         img.src = `/SiteImages/portfolio/projects/${folder}/${relPath}`
     });
+    const redirect = document.getElementById('redirect');
+
+    if (redirect) {
+        redirect.textContent = themeFolders[mode].err_redirect;
+    }
 }
 
 document.addEventListener('DOMContentLoaded', () => {

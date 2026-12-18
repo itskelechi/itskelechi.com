@@ -31,7 +31,7 @@
 
     <div class="tooltip">
         <p class="hm-redirect tooltip">
-            <a href="/home">(Follow the stones to the transporter)</a>
+            <a href="/home">(Follow the <span id="redirect">path</span> to the transporter)</a>
             <span class="tooltiptext">or click here - if lazy</span>
         </p>
     </div>
@@ -78,23 +78,23 @@
         font-size: clamp(16px, 6vw, 20px);
     }
     /* Base Layout */
-#err404 {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    padding: 2rem;
-    z-index: 0;
-    min-width: 490px;
-}
+    #err404 {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        padding: 2rem;
+        z-index: 0;
+        min-width: 490px;
+    }
 
-/* Responsive Font Scaling */
+    /* Responsive Font Scaling */
 
-.text{
-    font-family: "Silkscreen",sans-serif;
-    font-size: clamp(12px, 1.5vw, 16px);
-}
+    .text{
+        font-family: "Silkscreen",sans-serif;
+        font-size: clamp(12px, 1.5vw, 16px);
+    }
 
     .err-msg{
         position: fixed;
@@ -131,16 +131,7 @@
         right: 5%;
         font-size: 14px;
     }
-    .return-home{
-        position: fixed;
-        top: 50%; 
-        right: max(52%, min(50px, calc(90% - (100vw - 705px))));        
-        transform: translateY(-50%);
-        text-align: center;
-        width: min(200px, 30vw);
-        height: 100px;
-        transition: all 0.3s ease;
-    }
+
     svg{
         position: absolute;
         top: calc(50% - 75px); /* Adjust this value as needed */
