@@ -23,3 +23,4 @@ function formatTime(d) {
     console.log(`Date: ${after12}:${mins} ${AMPM}`)
     return `${after12}:${mins} ${AMPM}`
 }
+

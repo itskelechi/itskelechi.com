@@ -7,13 +7,67 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&ampdisplay=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
-    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">    
+    <script src="Scripts/search.js"></script>
 
-    
-<script src="Scripts/search.js"></script>
+    <style>
+      .viewModebtn {
+        display: flex;
+        position: fixed;
+        justify-content: center;
+        top: 10%;
+        align-items: center;
+        padding-bottom: 1rem;
+        z-index: 1;
+        gap: 25px;
+        flex-wrap: wrap;
+      }
+      .sm-btn-light{
+        border: 3px outset #eeded2; 
+        background-color: #e6bed4;
+        color: #a55280;
+        transition: background-color 0.3s ease, color 0.3s ease;
+        cursor: url(./SiteImages/LightMode/icons/mouse-pointer.png), pointer;  
+        box-shadow: 3px 3px #bd84a3, 0 0 0 3px #eddde3;
+      }
+      .sm-btn-light:hover{
+        background-color: #cdffd8;
+        color: #a55280;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      }
+      .sm-btn-dark{
+        border: 3px outset #5d0a0a; 
+        background-color: #490202;
+        color: #c04136;
+        transition: background-color 0.3s ease, color 0.3s ease;
+        cursor: url(./SiteImages/DarkMode/icons/mouse-pointer.png), pointer;  
+        box-shadow: 3px 3px #c04136, 0 0 0 3px #490202;
+      }
+      
+      .sm-btn-dark:hover{
+        background-color: #415b44;
+        color: #0b120c;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      }
 
+      .sm-btn-arte{
+        border: 3px outset #1d1409; 
+        background-color: #4d351a;
+        color: #b5beb6;
+        transition: background-color 0.3s ease, color 0.3s ease;
+        cursor: url(./SiteImages/LightMode/icons/mouse-pointer.png), pointer;  
+        box-shadow: 3px 3px #415b44, 0 0 0 3px #291c0e;
+      }
+
+      .sm-btn-punk{
+        border: 3px outset #990707; 
+        background-color: #202ab3;
+        color: #b5beb6;
+        transition: background-color 0.3s ease, color 0.3s ease;
+        cursor: url(./SiteImages/LightMode/icons/mouse-pointer.png), pointer;  
+        box-shadow: 3px 3px #b5beb6, 0 0 0 3px #760404;
+      }
+    </style>
   </head>
  
   <body>
@@ -24,12 +78,22 @@
         <div class="button" style="justify-content; center;">
           <a href="/home">
             <button type="submit"> HOME </button> 
+            <span class="nav-icon">          
+              <img src="../SiteImages/LightMode/Icons/home-icon.png" 
+               data-theme-image data-relative-path="Icons/home-icon" 
+               class="sm-icon" style="display:none" alt="Home">
+            </span>
           </a>
         </div>
 
         <div class="button" style="justify-content; center;">
           <a href="/about">
             <button type="submit"> ABOUT </button> 
+            <span class="nav-icon">          
+              <img src="../SiteImages/LightMode/Icons/about-icon.png" 
+               data-theme-image data-relative-path="Icons/about-icon" 
+               class="sm-icon" style="display:none" alt="About">
+            </span>
           </a>
         </div>
         
@@ -37,17 +101,71 @@
         <div class="button" style="justify-content; center;">
           <a href="/projects">
             <button type="submit"> PROJECTS </button> 
+            <span class="nav-icon">          
+              <img src="../SiteImages/LightMode/Icons/projects-icon.png" 
+               data-theme-image data-relative-path="Icons/projects-icon" 
+               class="sm-icon" style="display:none" alt="Projects">
+            </span>
           </a>
         </div>
           
         <div class="button" style="justify-content; center;">
           <a href="/blog">
             <button type="submit"> BLOGS </button> 
+            <span class="nav-icon">          
+              <img src="../SiteImages/LightMode/Icons/blog-icon.png" 
+               data-theme-image data-relative-path="Icons/blog-icon" 
+               class="sm-icon" style="display:none" alt="Blogs">
+            </span>
           </a>
         </div>      
         
+        <div class="button" style="justify-content; center;">
+          <a href="/contact">
+            <button type="submit"> CONTACT </button> 
+            <span class="nav-icon">          
+              <img src="../SiteImages/LightMode/Icons/contact-icon.png" 
+               data-theme-image data-relative-path="Icons/contact-icon" 
+               class="sm-icon" style="display:none" alt="Contact Me">
+            </span>
+          </a>
+        </div>
       </div>
     </header>
-    <img src = "SiteImages/layout/cloud.png" class="cloud">
+    
+    {{!-- <img src = "SiteImages/layout/cloud.png" class="cloud"> --}}
   
       <main>
+        <div id="theme-toggle" class="viewModebtn">
+          <button 
+              onclick="toggleMode('light')"
+              id="viewLightMode"
+              data-mode-button="light"
+              class="sm-btn sm-btn-light">
+              Pink Mode
+          </button>
+
+          <button 
+              onclick="toggleMode('dark')"
+              id="viewDarkMode"
+              data-mode-button="dark"
+              class="sm-btn sm-btn-dark">
+              Goth Mode
+          </button>
+
+          {{!-- <button 
+              onclick="toggleMode('arte')"
+              id="viewArteMode"
+              data-mode-button="arte"
+              class="sm-btn sm-btn-arte">
+              Arte Mode
+          </button> 
+          
+          <button 
+              onclick="toggleMode('punk')"
+              id="viewPunkMode"
+              data-mode-button="punk"
+              class="sm-btn sm-btn-punk">
+              Punk Mode
+          </button> --}}
+        </div>

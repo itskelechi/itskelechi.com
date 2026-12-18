@@ -1,0 +1,61 @@
+<div id="waitroom">
+
+   <h1>Wait here...</h1>
+    <div class="container">
+
+        <div class="window">
+            <div class="title-bar">
+                <div class="title-bar-text">
+                    Are you Lost?...
+                </div>
+                <div class="title-bar-ctrl">
+                    <button class="close" id="mini" disabled>&#95;</button>
+                    <button class="close" id="XCls" disabled>&#10006;</button>
+                </div>
+            </div>
+            <div class="window-body">
+                <p>Where did you wish to go?</p>
+                <div>
+                    <div class="button" >
+                        <a href="/home" target="_blank">
+                            <button type="submit"> Home </button> 
+                        </a>
+                    </div>
+
+                    <div class="button">
+                         <a href="/contact" target="_blank">
+                            <button type="submit"> Contacts </button> 
+                        </a>
+                    </div>
+                </div>
+        </div>
+
+    </div>
+     <p id="last"> HII </p>
+</div> 
+</main>
+<style>
+    .window{
+        width: clamp(400px, 8vw, 850px);
+        height: clamp(265px, 4vh, 650px);
+    }
+    .window-body {
+        display: flex; 
+        flex-direction: column;
+        align-content: center;
+        text-align: center; 
+        justify-content: center;
+    }
+    .window-body div {
+        display: inline-block;
+
+    }
+    .window-body div .button{
+        margin: 20px 42px 0 0;
+        width: fit-content;
+       justify-content: center;
+    }
+    h1{
+        font-size: 2.5rem;
+    }
+</style>
