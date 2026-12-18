@@ -53,7 +53,7 @@ USER_PASS=yourEmailAppPassword
 
 In style.css:
 
-:root {
+html[data-mode="light"] :root {
   --background-pink: #e6bed4;  /* background */
   --mauve-pink: #a55280; /* text colour, window frame*/
   --light-mauve: #c38da2; /* header background, button text, dialog*/
@@ -92,14 +92,13 @@ Then take a stroll down http://localhost:3000 and enjoy your stay or wreck the p
 ### 🚧 To-Do List
 
 - Add boot-up sound or error beep
-
 - Draggable windows or modal popups (Win98-style)
-
 - Expand poetry and game interactivity
-
     Easter eggs + secret keystrokes?
-    
-- Dark mode
+- Arte mode
+- SiteMap
+- Gitlab CI
+- Gitlab deployment
 
 ### 👋🏾 About Me
 
